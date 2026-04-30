@@ -1,0 +1,36 @@
+Michael Thompson
+DevOps Engineer
+m.thompson@cloudops.io | +1-555-0303 | Seattle, WA
+
+Summary
+DevOps/SRE professional with 5 years managing cloud infrastructure at scale. Expert in Kubernetes, Terraform, and CI/CD automation. Basic understanding of ML model deployment.
+
+Skills
+AWS, GCP, Kubernetes, Docker, Terraform, Ansible, Jenkins, GitHub Actions, Linux, Bash, Python, Go, Prometheus, Grafana, ELK Stack, Helm, ArgoCD, PostgreSQL, Redis
+
+Experience
+Senior DevOps Engineer | CloudFirst Inc | 2021-Present
+- Managed Kubernetes clusters serving 50M+ requests/day
+- Built IaC framework with Terraform (100+ modules)
+- Reduced deployment time from 2 hours to 15 minutes
+- On-call rotation, maintained 99.99% uptime SLA
+
+DevOps Engineer | ScaleUp Technologies | 2019-2021
+- Migrated monolith to microservices architecture (12 services)
+- Implemented monitoring stack (Prometheus + Grafana + PagerDuty)
+- Automated database backups and disaster recovery
+
+Junior Systems Admin | HostPro | 2018-2019
+- Managed Linux servers (Ubuntu, CentOS)
+- Wrote Bash scripts for automation
+
+Education
+B.S. Information Technology, University of Washington, 2018
+
+Certifications
+- AWS Solutions Architect Professional
+- Certified Kubernetes Administrator (CKA)
+- HashiCorp Terraform Associate
+
+Languages
+English (native)

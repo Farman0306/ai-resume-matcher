@@ -1,0 +1,37 @@
+Sarah Chen
+Senior AI Engineer
+san.francisco@email.com | +1-555-0101 | San Francisco, CA
+
+Summary
+Experienced AI/ML engineer with 6+ years building production NLP and computer vision systems. Led teams of 3-5 engineers at two startups. Passionate about LLMs, RAG systems, and scalable ML infrastructure.
+
+Skills
+Python, PyTorch, TensorFlow, LangChain, LangGraph, Hugging Face, OpenAI API, AWS SageMaker, Docker, Kubernetes, PostgreSQL, Redis, FastAPI, MLflow, Weights & Biases, Git, CI/CD, Spark, Airflow
+
+Experience
+Senior AI Engineer | TechNova AI | 2022-Present
+- Led development of RAG-based document QA system serving 10K+ daily queries
+- Built multi-agent orchestration pipeline using LangGraph for customer support automation
+- Reduced model inference latency by 40% through quantization and caching strategies
+- Mentored 3 junior engineers on ML best practices
+
+ML Engineer | DataMind Inc | 2019-2022
+- Developed NER and text classification models for healthcare data (95% F1 score)
+- Built end-to-end ML pipeline on AWS (SageMaker, Lambda, S3)
+- Implemented A/B testing framework for model deployment decisions
+- Processed 50M+ medical records using Spark and Airflow
+
+Junior Data Scientist | AnalyticsFirst | 2018-2019
+- Built recommendation engine using collaborative filtering
+- Created dashboards and reports using Python and Tableau
+
+Education
+M.S. Computer Science, Stanford University, 2018
+B.S. Mathematics, UC Berkeley, 2016
+
+Certifications
+- AWS Certified Machine Learning Specialty
+- Deep Learning Specialization (Coursera)
+
+Languages
+English (native), Mandarin (fluent)

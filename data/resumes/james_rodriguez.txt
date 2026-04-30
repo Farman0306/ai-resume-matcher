@@ -1,0 +1,34 @@
+James Rodriguez
+Full Stack Developer
+james.r@devmail.com | +1-555-0202 | Austin, TX
+
+Summary
+Full-stack developer with 4 years of experience building web applications. Strong in React, Node.js, and cloud deployments. Some exposure to ML through side projects.
+
+Skills
+JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, PostgreSQL, MongoDB, Docker, AWS, Git, REST APIs, GraphQL, Tailwind CSS, HTML/CSS
+
+Experience
+Senior Frontend Developer | WebScale Labs | 2022-Present
+- Built React component library used across 5 products
+- Led migration from REST to GraphQL, improving API efficiency 30%
+- Implemented CI/CD pipeline with GitHub Actions
+- Collaborated with ML team on model deployment dashboard
+
+Full Stack Developer | StartupHub | 2020-2022
+- Developed customer-facing SaaS application (React + Node.js)
+- Built real-time notification system using WebSockets
+- Managed PostgreSQL database with 2M+ records
+
+Intern | CodeCraft | 2019-2020
+- Built internal tools with Python Flask
+- Learned agile development practices
+
+Education
+B.S. Computer Science, University of Texas at Austin, 2020
+
+Certifications
+- AWS Certified Developer Associate
+
+Languages
+English (native), Spanish (conversational)

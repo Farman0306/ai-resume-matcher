@@ -1,0 +1,32 @@
+Priya Sharma
+Machine Learning Engineer
+priya.sharma@techmail.com | +91-9876543210 | Bangalore, India
+
+Summary
+ML Engineer with 3 years of experience in NLP and deep learning. Focused on transformer models, fine-tuning, and production ML systems. Active open-source contributor.
+
+Skills
+Python, PyTorch, Hugging Face Transformers, scikit-learn, LangChain, OpenAI API, FastAPI, Docker, AWS, GCP, Pandas, NumPy, SQL, Git, MLflow, DVC, ONNX, Streamlit
+
+Experience
+ML Engineer | AI Solutions Pvt Ltd | 2023-Present
+- Fine-tuned Llama-2 and Mistral models for domain-specific tasks using LoRA
+- Built text classification pipeline processing 1M+ documents daily
+- Deployed models on AWS ECS with auto-scaling (99.5% uptime)
+- Implemented RAG system using ChromaDB and LangChain
+
+Data Scientist | TechInnovate | 2021-2023
+- Developed sentiment analysis model for social media monitoring (92% accuracy)
+- Built customer churn prediction model saving $2M annually
+- Created automated reporting pipeline using Airflow
+
+Education
+M.Tech Artificial Intelligence, IIT Bombay, 2021
+B.Tech Computer Science, NIT Trichy, 2019
+
+Certifications
+- Google Cloud Professional ML Engineer
+- Hugging Face NLP Course
+
+Languages
+English (fluent), Hindi (native), Tamil (conversational)
