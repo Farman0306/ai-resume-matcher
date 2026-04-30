@@ -1,0 +1,24 @@
+# AI Resume Matcher Configuration
+
+app:
+  name: "AI Resume Matcher"
+  version: "1.0.0"
+  log_level: "INFO"
+
+# LLM (optional - for enhanced parsing)
+llm:
+  provider: "openai"
+  model: "gpt-4o-mini"
+  use_for_parsing: false
+
+# Matching weights
+matching:
+  skill_weight: 0.40
+  experience_weight: 0.25
+  education_weight: 0.15
+  keyword_weight: 0.20
+
+# API
+api:
+  host: "0.0.0.0"
+  port: 8000
