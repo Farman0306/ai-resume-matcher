@@ -15,5 +15,6 @@ setup(
         "python-multipart>=0.0.9",
         "python-dotenv>=1.0.0",
         "pyyaml>=6.0.0",
+        "streamlit>=1.35.0",
     ],
 )

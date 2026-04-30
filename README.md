@@ -43,12 +43,25 @@ git clone https://github.com/Farman0306/ai-resume-matcher.git
 cd ai-resume-matcher
 pip install -r requirements.txt
 
-# Run API
+# Run Streamlit UI
+streamlit run app.py
+
+# Or run API
 uvicorn api.main:app --reload
 
 # Or test with demo notebook
 cd notebooks && jupyter notebook demo.ipynb
 ```
+
+## Streamlit UI
+
+The app includes a full interactive UI with three modes:
+
+- **Single Match** — Paste a resume + define a job → get instant scoring & gap analysis
+- **Rank Candidates** — Compare multiple resumes against one job → ranked leaderboard
+- **Browse Samples** — Explore the 4 dummy resumes and 3 job descriptions
+
+![Streamlit UI](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
 ## Usage
 
