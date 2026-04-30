@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Senior AI Engineer",
+    "company": "InnovateTech AI",
+    "description": "We are looking for a Senior AI Engineer to lead our LLM and NLP initiatives. You will build production RAG systems, fine-tune models, and develop multi-agent pipelines. The ideal candidate has strong Python skills, experience with LangChain/LangGraph, and has deployed ML models at scale on AWS.",
+    "required_skills": ["Python", "LangChain", "PyTorch", "RAG", "AWS", "Docker", "NLP"],
+    "preferred_skills": ["LangGraph", "Kubernetes", "Fine-tuning", "MLflow", "FastAPI"],
+    "min_experience_years": 5,
+    "education_required": "Master's degree in CS or related field",
+    "location": "San Francisco, CA (Hybrid)"
+  },
+  {
+    "title": "Full Stack ML Engineer",
+    "company": "DataDriven Labs",
+    "description": "Join our team to build AI-powered web applications. You'll work on the full stack from React frontends to Python ML backends. Experience with both frontend development and machine learning is required.",
+    "required_skills": ["Python", "React", "FastAPI", "PostgreSQL", "Docker", "Machine Learning"],
+    "preferred_skills": ["TypeScript", "LangChain", "AWS", "Next.js", "TensorFlow"],
+    "min_experience_years": 3,
+    "education_required": "Bachelor's degree in Computer Science",
+    "location": "Remote"
+  },
+  {
+    "title": "MLOps Engineer",
+    "company": "ScaleAI Corp",
+    "description": "We need an MLOps engineer to bridge our ML and infrastructure teams. You'll manage model deployment pipelines, monitoring, and scaling on Kubernetes. Strong DevOps background with ML model serving experience required.",
+    "required_skills": ["Kubernetes", "Docker", "AWS", "Python", "CI/CD", "MLflow", "Terraform"],
+    "preferred_skills": ["ArgoCD", "Prometheus", "Grafana", "SageMaker", "Go"],
+    "min_experience_years": 4,
+    "education_required": "Bachelor's degree",
+    "location": "Seattle, WA"
+  }
+]
